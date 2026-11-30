@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Specially For Alka Goswami ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 12px;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+    background:
+    radial-gradient(circle at top left, #ffb7d5, transparent 40%),
+    radial-gradient(circle at bottom right, #c9a2ff, transparent 45%),
+    linear-gradient(135deg, #240b36, #512b58, #8e437a);
+}
+
+/* Background stars */
+
+.stars {
+    position: fixed;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 10px white;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from {opacity: .2; transform: scale(.7);}
+    to {opacity: 1; transform: scale(1.5);}
+}
+
+/* Main Card */
+
+.card {
+    width: 420px;
+    max-width: 100%;
+    position: relative;
+    padding: 35px 27px;
+    text-align: center;
+    border-radius: 30px;
+    background: linear-gradient(145deg,
+    rgba(255,255,255,.97),
+    rgba(255,220,239,.95));
+    box-shadow:
+    0 0 30px rgba(255,105,180,.4),
+    0 20px 70px rgba(0,0,0,.4);
+    border: 2px solid rgba(255,255,255,.8);
+    animation: cardEntry 1.5s ease;
+    z-index: 2;
+}
+
+@keyframes cardEntry {
+    from {
+        opacity: 0;
+        transform: translateY(60px) rotateX(15deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+    }
+}
+
+/* Top Decoration */
+
+.top-label {
+    display: inline-block;
+    padding: 8px 18px;
+    background: linear-gradient(45deg,#ff5c9a,#c44bda);
+    color: white;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 15px #eab1d5;
+}
+
+.big-heart {
+    font-size: 75px;
+    display: inline-block;
+    filter: drop-shadow(0 5px 10px #ff80b5);
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform: scale(1);}
+    50% {transform: scale(1.18);}
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-top: 12px;
+    background: linear-gradient(45deg,#e52d82,#9638c9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: #a04c88;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.line {
+    width: 75px;
+    height: 3px;
+    margin: 22px auto;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#ff5e9c,#b34ed3);
+}
+
+/* Shayari */
+
+.shayari-box {
+    padding: 20px 15px;
+    border-radius: 20px;
+    background: linear-gradient(135deg,#fff0f7,#f7e9ff);
+    border: 1px solid #f5c5df;
+    box-shadow: inset 0 0 15px rgba(255,120,180,.08);
+}
+
+.shayari-title {
+    color: #d63384;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.shayari {
+    color: #704263;
+    font-size: 14px;
+    line-height: 2.1;
+}
+
+.quote {
+    color: #e64b91;
+    font-size: 25px;
+}
+
+/* Message */
+
+.message {
+    color: #805474;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 22px 0;
+}
+
+/* Button */
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(45deg,#ff4f91,#b448d4);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(222,65,150,.3);
+    transition: .4s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(222,65,150,.5);
+}
+
+/* Surprise */
+
+#surprise {
+    display: none;
+    padding: 20px 12px;
+    margin-top: 22px;
+    border-radius: 18px;
+    background: #fff0f7;
+    border: 1px dashed #e879ae;
+    color: #bd397d;
+    font-size: 14px;
+    line-height: 2;
+    animation: reveal .8s ease;
+}
+
+@keyframes reveal {
+    from {opacity: 0; transform: scale(.8);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #bc679a;
+    letter-spacing: 1px;
+}
+
+.footer span {
+    color: #ed4c91;
+}
+
+/* Floating hearts */
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:400px) {
+    .card {padding: 28px 18px;}
+    h1 {font-size: 30px;}
+    .shayari {font-size: 13px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top-label">
+        ✨ A LITTLE GIFT FOR YOU ✨
+    </div>
+
+    <br>
+
+    <div class="big-heart">💗</div>
+
+    <h1>Alka Goswami</h1>
+
+    <div class="subtitle">
+        SOME PEOPLE ARE TRULY SPECIAL 🌷
+    </div>
+
+    <div class="line"></div>
+
+    <div class="shayari-box">
+
+        <div class="shayari-title">
+            🌹 तुम्हारे लिए एक खास शायरी 🌹
+        </div>
+
+        <div class="quote">❝</div>
+
+        <div class="shayari">
+            चाँद की चाँदनी से प्यारी हो तुम,<br>
+            फूलों की खुशबू से न्यारी हो तुम।<br>
+            हर लम्हा खुशियों से भरा रहे तुम्हारा,<br>
+            क्योंकि अपनी मुस्कान से सबसे प्यारी हो तुम। ❤️
+        </div>
+
+        <div class="quote">❞</div>
+
+    </div>
+
+    <div class="message">
+        Dear Alka! 💕<br>
+        जिंदगी में कुछ दोस्त ऐसे होते हैं,
+        जिनकी मौजूदगी ही चेहरे पर मुस्कान ले आती है।
+        तुम हमेशा खुश रहो, मुस्कुराती रहो
+        और अपने हर सपने को पूरा करो। 🌸
+    </div>
+
+    <button onclick="openSurprise()">
+        🎁 Open Your Special Surprise
+    </button>
+
+    <div id="surprise">
+        🌺 A Special Message For You 🌺
+        <br><br>
+        अलका, तुम्हारी जिंदगी का हर दिन
+        एक खूबसूरत कहानी बने।
+        हर रास्ते पर खुशियाँ मिलें,
+        हर ख्वाहिश पूरी हो।
+        <br><br>
+        हमेशा अपनी प्यारी मुस्कान बनाए रखना। 🦋
+        <br><br>
+        <b>Keep Shining, Alka! ✨❤️</b>
+    </div>
+
+    <div class="footer">
+        MADE WITH <span>❤️</span> & LOTS OF CARE
+        <br><br>
+        ✨ SPECIAL CARD • JUST FOR ALKA ✨
+    </div>
+
+</div>
+
+<script>
+
+// Create background stars
+for(let i = 0; i < 45; i++) {
+    let star = document.createElement("div");
+    star.className = "stars";
+
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.top = Math.random() * 100 + "vh";
+    star.style.animationDelay = Math.random() * 2 + "s";
+
+    document.body.appendChild(star);
+}
+
+// Floating animations
+function createFloating() {
+    const emojis = ["💗","💕","🌸","✨","🌹","💖","🦋"];
+
+    let item = document.createElement("div");
+    item.className = "floating";
+    item.innerHTML = emojis[
+        Math.floor(Math.random() * emojis.length)
+    ];
+
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.fontSize = (15 + Math.random() * 20) + "px";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 10000);
+}
+
+setInterval(createFloating, 500);
+
+// Surprise Button
+function openSurprise() {
+    let surprise = document.getElementById("surprise");
+    let button = document.querySelector("button");
+
+    if(surprise.style.display === "block") {
+        surprise.style.display = "none";
+        button.innerHTML = "🎁 Open Your Special Surprise";
+    } else {
+        surprise.style.display = "block";
+        button.innerHTML = "💖 Close Surprise";
+        
+        for(let i = 0; i < 30; i++) {
+            setTimeout(createFloating, i * 80);
+        }
+    }
+}
+
+</script>
+
+</body>
+</html>
